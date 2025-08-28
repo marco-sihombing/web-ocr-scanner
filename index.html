@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scan Foto ke Teks (OCR)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Scan Foto ke Teks (OCR)</h2>
+
+    <!-- Upload Foto -->
+    <button
+      class="btn btn-upload"
+      onclick="document.getElementById('fileInput').click()"
+    >
+      Upload Foto
+    </button>
+    <input
+      type="file"
+      id="fileInput"
+      accept="image/*"
+      style="display: none"
+      onchange="previewAndScan(event)"
+    />
+
+    <!-- Kamera -->
+    <button class="btn btn-camera" onclick="startCamera()">
+      Gunakan Kamera
+    </button>
+    <button
+      class="btn btn-camera"
+      onclick="takePhoto()"
+      id="takePhotoBtn"
+      style="display: none"
+    >
+      Ambil & Scan
+    </button>
+
+    <video id="camera" autoplay playsinline width="300"></video>
+    <canvas id="canvas" width="400" height="300"></canvas>
+
+    <h3>Hasil Gambar:</h3>
+    <img id="output" width="300" />
+
+    <h3>Hasil Teks:</h3>
+    <div id="result">Belum ada teks...</div>
+
+    <!-- Tesseract.js -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+    <script src="main.js"></script>
+  </body>
+</html>

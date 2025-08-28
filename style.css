@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+}
+h2 {
+  margin-bottom: 20px;
+}
+.btn {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+.btn-upload {
+  background: #4caf50;
+  color: white;
+}
+.btn-camera {
+  background: #2196f3;
+  color: white;
+}
+.btn:hover {
+  opacity: 0.8;
+}
+video,
+img,
+canvas {
+  margin-top: 20px;
+  border-radius: 8px;
+  max-width: 100%;
+}
+#camera,
+#canvas {
+  display: none;
+}
+#result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  white-space: pre-wrap;
+}
